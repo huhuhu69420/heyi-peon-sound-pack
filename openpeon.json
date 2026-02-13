@@ -1,0 +1,23 @@
+{
+  "cesp_version": "1.0",
+  "name": "Yi He Packs",
+  "display_name": "何1语音包",
+  "version": "1.0.0",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/Hello.mp3", "label": "开始工作。" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/Done.mp3", "label": "工作完成。" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/Error.mp3", "label": "嘿，出错了。" }
+      ]
+    }
+  }
+}
